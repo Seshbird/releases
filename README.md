@@ -1,0 +1,22 @@
+# Seshbird downloads
+
+Desktop builds of [Seshbird](https://seshbird.com): live help during coding interviews.
+
+**Get the latest version from [Releases](../../releases/latest).**
+
+| Platform | File |
+|---|---|
+| Windows 10/11 (64-bit) | `Seshbird-Windows-<version>.exe` |
+| Linux (x64) | `Seshbird-Linux-<version>.AppImage` |
+
+macOS builds are coming soon.
+
+## Install
+- **Windows:** run the `.exe` installer. If SmartScreen warns about an unrecognized app, choose **More info → Run anyway**.
+- **Linux:** `chmod +x Seshbird-Linux-*.AppImage && ./Seshbird-Linux-*.AppImage`
+
+## Use
+1. Open Seshbird and choose **Sign in with browser**.
+2. Approve the code on seshbird.com. A plan that includes the desktop app (BYOK, Pro or Max) is required.
+
+Need help? Contact support through [seshbird.com](https://seshbird.com).
