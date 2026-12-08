@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/seshbird-logo.svg" alt="Seshbird" width="360"></p>
+
 # Seshbird downloads
 
 Desktop builds of [Seshbird](https://seshbird.com): live help during coding interviews.
